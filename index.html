@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pin Real Envelope Letter Reveal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="experience" aria-live="polite">
+    <div class="grain" aria-hidden="true"></div>
+    <div class="orb orb-a" aria-hidden="true"></div>
+    <div class="orb orb-b" aria-hidden="true"></div>
+    <div class="orb orb-c" aria-hidden="true"></div>
+
+    <section class="intro-layer" id="introLayer">
+      <p class="kicker">Tap the pin to open</p>
+
+      <div class="stage" id="stage">
+        <article class="envelope" id="envelope" aria-label="Pinned envelope invitation">
+          <div class="envelope-shadow" aria-hidden="true"></div>
+
+          <div class="pocket pocket-back" aria-hidden="true"></div>
+
+          <div class="letter-card" aria-hidden="true">
+            <span>Private invitation</span>
+            <h1>Omar &amp; Laila</h1>
+            <p>Friday evening · Garden Hall · 8:30 PM</p>
+          </div>
+
+          <div class="pocket pocket-front" aria-hidden="true"></div>
+          <div class="flap flap-bottom" aria-hidden="true"></div>
+          <div class="flap flap-top" aria-hidden="true"></div>
+
+          <button class="pin-button" id="pinButton" aria-label="Open envelope">
+            <span class="pin-ripple"></span>
+            <span class="pin-head"></span>
+            <span class="pin-stem"></span>
+            <span class="pin-tip"></span>
+          </button>
+        </article>
+      </div>
+
+      <p class="helper">The letter stays hidden inside the envelope, then comes out after the bottom and top folds open.</p>
+    </section>
+
+    <div class="split-gate" aria-hidden="true">
+      <div class="gate-panel gate-left"></div>
+      <div class="gate-panel gate-right"></div>
+    </div>
+
+    <section class="destination-page" id="destinationPage" aria-hidden="true">
+      <nav class="nav-shell">
+        <strong>Maison Invite</strong>
+        <a href="#details">Details</a>
+      </nav>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="mini">Wedding Celebration</span>
+          <h2>Omar<br><em>&amp;</em><br>Laila</h2>
+          <p>With joy and love, we invite you to share a night full of warm moments, music, and beautiful memories.</p>
+          <div class="actions">
+            <a href="#details" class="primary">View Details</a>
+            <a href="#" class="secondary">Save Date</a>
+          </div>
+        </div>
+
+        <aside class="event-card" id="details">
+          <span class="card-label">Event details</span>
+          <div><span>Date</span><strong>08 Aug</strong></div>
+          <div><span>Time</span><strong>8:30 PM</strong></div>
+          <div><span>Place</span><strong>Garden Hall</strong></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
